@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b2b2b" />
+      <stop offset="100%" stop-color="#4a4a4a" />
+    </linearGradient>
+  </defs>
+  <!-- 底：圆角方块，与站点新拟态的圆角语言一致 -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#g)" />
+  <!-- 前端三层：顶栏 / 内容 / 卡片，对应「设计小助手」的结构感 -->
+  <rect x="13" y="14" width="38" height="6" rx="3" fill="#ffffff" />
+  <rect x="13" y="26" width="17" height="22" rx="3" fill="#ffffff" opacity="0.92" />
+  <rect x="34" y="26" width="17" height="10" rx="3" fill="#ffffff" opacity="0.55" />
+  <rect x="34" y="38" width="17" height="10" rx="3" fill="#ffffff" opacity="0.3" />
+</svg>

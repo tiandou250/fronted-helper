@@ -12,6 +12,7 @@ import "./motions2.css";
 import "./motions-big.css";
 import "./motions-v4.css";
 import "./motions-v6.css";
+import "./components.css";
 import "./detail.css";
 
 export const metadata: Metadata = {

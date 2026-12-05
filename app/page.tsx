@@ -30,6 +30,15 @@ export default function HomePage() {
             </span>
           </Link>
 
+          <Link className="nav-card" href="/parts/">
+            <span className="nav-kicker">Components</span>
+            <h3>常用部件</h3>
+            <p>按钮、表单、导航、浮层、数据展示，全部可交互，代码直接抄。</p>
+            <span className="nav-foot">
+              37 个部件 <span className="ar">→</span>
+            </span>
+          </Link>
+
           <Link className="nav-card" href="/motion/">
             <span className="nav-kicker">Motion Tool</span>
             <h3>动效工具</h3>
